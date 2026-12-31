@@ -130,6 +130,17 @@ export type { NewsArticle };
 
 const articles: NewsArticle[] = [
   {
+    slug: "save-the-date-4-march-2027",
+    date: "2026-12-14",
+    tag: "Events",
+    tags: ["UNESCO", "DRM"],
+    title: "Save the Date: UNESCO and DRM Digital Radio Showcase in Johannesburg, 4 March 2027",
+    excerpt:
+      "UNESCO and the DRM Consortium will present the results of their joint Southern African digital radio project in Johannesburg on 4 March 2027.",
+    body: [],
+    image: "/images/news/save-the-date-2027-cover.png",
+  },
+  {
     slug: "africa-tech-festival-2026",
     date: "2026-11-23",
     tag: "Events",
@@ -344,6 +355,7 @@ export type PostBlock =
   | { heading: string }
   | { lead: string }
   | { list: (string | { text: string; items: string[] })[] }
+  | { logos: { src: string; alt: string; width: number; height: number }[] }
   | { figure: string; alt: string; width?: number; height?: number; caption?: string }
   | { split: PostBlock[]; image: string; alt: string; width: number; height: number; fit?: "contain" };
 
@@ -362,6 +374,37 @@ export type LocalNewsPost = {
 };
 
 export const localNews: LocalNewsPost[] = [
+  {
+    slug: "save-the-date-4-march-2027",
+    title: "Save the Date: UNESCO and DRM Digital Radio Showcase in Johannesburg, 4 March 2027",
+    image: "/images/news/save-the-date-2027-cover.png",
+    noHero: true,
+    hashtags: ["drm", "unesco", "digitalradio", "savethedate"],
+    body: [
+      {
+        logos: [
+          { src: "/images/news/save-the-date-drm-logo.png", alt: "DRM – Digital Radio Mondiale", width: 1024, height: 430 },
+          { src: "/images/news/save-the-date-unesco-logo.png", alt: "UNESCO", width: 2495, height: 529 },
+        ],
+      },
+      {
+        lead: "Johannesburg will host a digital radio showcase on 4 March 2027, presenting the results of a joint project between UNESCO and the DRM Consortium.",
+      },
+      "[UNESCO](https://www.unesco.org/en) and the [DRM Consortium](https://www.drm.org/) are working together to show what digital radio can do for people in Southern Africa who need reliable public information. Using the open Digital Radio Mondiale (DRM) standard, the project covers topics such as education, climate change and preparing for disasters.",
+      "Radio can reach communities that have no internet connection, and it can keep them informed during a crisis. The partners also want the project to support a stronger, freer media in the region.",
+      { heading: "What will be presented" },
+      {
+        list: [
+          "Evidence gathered during the project",
+          "Feedback from listeners on the quality of content enhanced with AI and delivered over DRM",
+        ],
+      },
+      "What the partners learn will help shape similar projects in other countries and regions.",
+      "**Date:** 4 March 2027",
+      "**Place:** Johannesburg, South Africa",
+      "Source: [DRM Consortium, 14 December 2026](https://www.drm.org/save-the-date-march-4th-2027/)",
+    ],
+  },
   {
     slug: "africa-tech-festival-2026",
     title: "DRM SA and Sentech Showcase the Future of Digital Radio at Africa Tech Festival 2026",

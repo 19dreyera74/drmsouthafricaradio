@@ -4,7 +4,7 @@ import type { PostBlock } from "@/lib/content";
 import styles from "./PostBody.module.css";
 
 // Full drmsa.org post text: paragraphs, subheadings, (nested) lists, a lead line,
-// centred figures and text-beside-image rows, with [text](url), **bold** and *italic*.
+// centred figures, partner logo rows and text-beside-image rows, with [text](url), **bold** and *italic*.
 export default function PostBody({ blocks, className }: { blocks: PostBlock[]; className?: string }) {
   return <div className={className}>{blocks.map((block, i) => renderBlock(block, i))}</div>;
 }
@@ -23,6 +23,14 @@ function renderBlock(block: PostBlock, i: number) {
       <p key={i} className={styles.lead}>
         <RichText text={block.lead} />
       </p>
+    );
+  if ("logos" in block)
+    return (
+      <div key={i} className={styles.logos}>
+        {block.logos.map((logo) => (
+          <Image key={logo.src} src={logo.src} alt={logo.alt} width={logo.width} height={logo.height} sizes="(max-width: 700px) 60vw, 380px" className={styles.logo} />
+        ))}
+      </div>
     );
   if ("figure" in block)
     return (
