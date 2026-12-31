@@ -130,6 +130,17 @@ export type { NewsArticle };
 
 const articles: NewsArticle[] = [
   {
+    slug: "thank-you-2026",
+    date: "2026-12-31",
+    tag: "News",
+    tags: ["DRM"],
+    title: "Thank You for a Successful 2026",
+    excerpt:
+      "Watch our thank-you video to the members and partners of the DRM SA Group, with our best wishes for a prosperous 2027.",
+    body: [],
+    image: "/images/news/thank-you-2026.jpg",
+  },
+  {
     slug: "drm-africa-newsletter-december-2026",
     date: "2026-12-01",
     tag: "News",
@@ -366,6 +377,7 @@ export type PostBlock =
   | { heading: string }
   | { lead: string }
   | { list: (string | { text: string; items: string[] })[] }
+  | { video: string; poster: string; label: string }
   | { logos: { src: string; alt: string; width: number; height: number }[] }
   | { figure: string; alt: string; width?: number; height?: number; caption?: string }
   | { split: PostBlock[]; image: string; alt: string; width: number; height: number; fit?: "contain" };
@@ -385,6 +397,18 @@ export type LocalNewsPost = {
 };
 
 export const localNews: LocalNewsPost[] = [
+  {
+    slug: "thank-you-2026",
+    title: "Thank You for a Successful 2026",
+    image: "/images/news/thank-you-2026.jpg",
+    noHero: true,
+    hashtags: ["drm", "broadcasting", "DigitalSoundBroadcasting"],
+    body: [
+      { video: "/videos/thank-you-2026.mp4", poster: "/images/news/thank-you-2026.jpg", label: "DRM SA Group thank-you video for 2026" },
+      "2026 was a very successful year for the [DRM SA GROUP](/). Thank you to our members for their support throughout the year and to our partners, specifically the [DRM - Digital Radio Mondiale](https://www.drm.org/) for their invaluable contribution. Our biggest achievement was demonstrating distance learning on #DRM FM band.",
+      "May 2027 be a prosperous year for digital sound broadcasting.",
+    ],
+  },
   {
     slug: "drm-africa-newsletter-december-2026",
     title: "DRM Africa Newsletter, December 2026: South Africa and Nigeria in the Spotlight",

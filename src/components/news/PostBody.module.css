@@ -97,3 +97,12 @@
 .logo:first-child {
   max-height: 92px;
 }
+
+.video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 16px;
+  background: #071a45;
+  margin-bottom: 10px;
+}

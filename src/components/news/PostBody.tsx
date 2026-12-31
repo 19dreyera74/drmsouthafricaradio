@@ -24,6 +24,10 @@ function renderBlock(block: PostBlock, i: number) {
         <RichText text={block.lead} />
       </p>
     );
+  if ("video" in block)
+    return (
+      <video key={i} className={styles.video} src={block.video} poster={block.poster} aria-label={block.label} controls playsInline preload="metadata" />
+    );
   if ("logos" in block)
     return (
       <div key={i} className={styles.logos}>
