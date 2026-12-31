@@ -130,6 +130,17 @@ export type { NewsArticle };
 
 const articles: NewsArticle[] = [
   {
+    slug: "drm-africa-newsletter-december-2026",
+    date: "2026-12-01",
+    tag: "News",
+    tags: ["DRM"],
+    title: "DRM Africa Newsletter, December 2026: South Africa and Nigeria in the Spotlight",
+    excerpt:
+      "The DRM Consortium’s last Africa newsletter of 2026 features DRM SA at the Africa Tech Festival, our new website, digital radio for education in Nigeria and more.",
+    body: [],
+    image: "/images/news/drm-africa-newsletter.png",
+  },
+  {
     slug: "save-the-date-4-march-2027",
     date: "2026-12-14",
     tag: "Events",
@@ -374,6 +385,51 @@ export type LocalNewsPost = {
 };
 
 export const localNews: LocalNewsPost[] = [
+  {
+    slug: "drm-africa-newsletter-december-2026",
+    title: "DRM Africa Newsletter, December 2026: South Africa and Nigeria in the Spotlight",
+    image: "/images/news/drm-africa-newsletter.png",
+    hashtags: ["drm", "digitalradio", "africa", "newsletter"],
+    body: [
+      {
+        lead: "The DRM Consortium has published its final Africa newsletter of 2026, and two of its stories come from the DRM SA Group.",
+      },
+      "Here is a short guide to what is inside. You can [read the full newsletter on drm.org](https://www.drm.org/drm-africa-newsletter-december-2026/).",
+      { heading: "DRM SA in the news" },
+      {
+        list: [
+          "**Africa Tech Festival 2026:** Sentech and the DRM SA Group demonstrated DRM receivers, learning content and emergency information in Cape Town. [Read our article](/news/local/africa-tech-festival-2026).",
+          "**Our new website:** the newsletter also covers the redesigned DRM SA site, a central place for broadcasters, industry and the public to learn about DRM in the region. [Read our article](/news/local/redesigned-website-launch).",
+        ],
+      },
+      { heading: "Digital radio and education" },
+      {
+        list: [
+          "**Nigeria:** DRM has appeared in the Nigerian media for the first time. An article in The Record looks at how digital radio could support distance learning there. [Read it in The Record](https://therecord.broadcastmediaafrica.com/article/beyond-broadcasting-how-digital-radio-could-help-address-nigerias-education-challenge).",
+          "**The Gambia and India:** after a proof of concept in The Gambia, DRM distance learning has been presented in India, including at the University of Kashmir and at DIDAC India 2026 in Bengaluru. [Find out more](https://www.drm.org/drm-connects-broadcasting-and-edtech-at-didac-india-2026/).",
+        ],
+      },
+      { heading: "Emergency warnings and radio in the car" },
+      {
+        list: [
+          "**When disaster strikes:** DRM’s Emergency Warning Functionality can send alerts and essential information to the people affected. [Read about DRM emergency warnings](https://www.drm.org/the-power-of-drm-emergency-warnings-when-everything-else-fails-radio-remains-resilient/).",
+          "**In the car:** as dashboards become more connected, the Consortium explains why drivers still need broadcast radio. [Read the article](https://www.drm.org/digital-radio-remains-essential-in-the-car/).",
+        ],
+      },
+      { heading: "Receivers and resources" },
+      {
+        list: [
+          "**New receiver:** the BKS ES006, a multi-standard receiver from Consortium member Elements Innovation, is drawing interest from radio enthusiasts. [See the receiver](https://www.drm.org/bks-es006-multi-standard-drm-receiver-gets-noticed/).",
+          "**DRM Handbook:** version 6.0.1 is now available in Chinese as well as English, free to download. [Get the handbook](https://handbook.drm.org/).",
+          "**Broadcast schedules:** the B26 season schedules are online. They are provisional, so check them before tuning in. [View the schedules](https://schedule.drm.org/).",
+          "**Videos:** a set of short films introduces the DRM standard and its features. [Watch the videos](https://www.drm.org/about-drm/corporate-videos/).",
+        ],
+      },
+      { heading: "Get involved" },
+      "The Consortium welcomes news, projects and questions from across Africa for the next edition. Write to [projectoffice@drm.org](mailto:projectoffice@drm.org), or [subscribe to the newsletter](https://www.drm.org/news/newsletters/) to receive it by email.",
+      "Source: [DRM Consortium, 1 December 2026](https://www.drm.org/drm-africa-newsletter-december-2026/)",
+    ],
+  },
   {
     slug: "save-the-date-4-march-2027",
     title: "Save the Date: UNESCO and DRM Digital Radio Showcase in Johannesburg, 4 March 2027",
