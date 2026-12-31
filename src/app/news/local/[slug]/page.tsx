@@ -83,7 +83,7 @@ export default async function LocalArticle({ params }: Props) {
               { label: a.title },
             ]}
           />
-          <h1 className={styles.title}>{a.title}</h1>
+          <h1 className={`${styles.title} ${styles.articleTitle}`}>{a.title}</h1>
           <div className={styles.articleMeta}>
             {tags.map((t) => (
               <Link key={t} href={`/news/local?tag=${encodeURIComponent(t)}`} className={styles.articleTag}>

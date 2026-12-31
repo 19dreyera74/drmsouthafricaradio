@@ -134,7 +134,7 @@ const articles: NewsArticle[] = [
     date: "2026-12-14",
     tag: "Events",
     tags: ["UNESCO", "DRM"],
-    title: "Save the Date: UNESCO and DRM Digital Radio Showcase in Johannesburg, 4 March 2027",
+    title: "Save the Date: UNESCO and DRM Digital Radio Showcase in Johannesburg, 4 March 2027",
     excerpt:
       "UNESCO and the DRM Consortium will present the results of their joint Southern African digital radio project in Johannesburg on 4 March 2027.",
     body: [],
@@ -376,7 +376,7 @@ export type LocalNewsPost = {
 export const localNews: LocalNewsPost[] = [
   {
     slug: "save-the-date-4-march-2027",
-    title: "Save the Date: UNESCO and DRM Digital Radio Showcase in Johannesburg, 4 March 2027",
+    title: "Save the Date: UNESCO and DRM Digital Radio Showcase in Johannesburg, 4 March 2027",
     image: "/images/news/save-the-date-2027-cover.png",
     noHero: true,
     hashtags: ["drm", "unesco", "digitalradio", "savethedate"],
